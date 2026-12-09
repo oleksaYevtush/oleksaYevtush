@@ -1,82 +1,122 @@
-# <h1 align="center"><img src="./assets/helloworld.gif" width="130px" height="100px" alt="GIF"> my name is Oleksandra! 
-</h1>
+<div align="center">
 
-### <div align="center"> :woman_technologist: I'm a Frontend Developer<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40px"> I am a dedicated learner who keeps up with current industry trends to provide innovative solutions. I am keen to interact with fellow professionals and collaborate on new opportunities! </div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:8E7BFF,100:68D7D3&height=220&section=header&text=Oleksandra%20Yevtushenko&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=FRONTEND%20DEVELOPER%20%E2%80%A2%20REACT%20%E2%80%A2%20TYPESCRIPT&descSize=15&descAlignY=57&animation=twinkling" width="100%" alt="Animated gradient header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A9B7FF&center=true&vCenter=true&width=850&lines=Building+useful+things+for+the+web;React+%2B+TypeScript+%2B+a+little+pixel+magic;Turning+ideas+into+interactive+experiences" alt="Typing animation" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-8E7BFF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-oleksa-yevtush.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oleksa-yevtush/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OlexaEvtush)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:olexaevtush@gmail.com)
+
+</div>
+
+---
+
+## ✦ A little about me
+
+I'm a **Frontend Developer** who enjoys turning ideas into thoughtful, interactive web experiences.
+
+I work primarily with **React, JavaScript, and TypeScript**. I like building things end to end: shaping the UI, managing application state, solving interaction logic, and polishing the details that make an app feel good to use.
+
+- 🧩 Building responsive interfaces and interactive web applications.
+- 🎮 Exploring creative coding through small games and playful UI.
+- 🛠️ Learning by shipping projects, testing ideas, and improving what I've built.
+- 🌍 Open to **remote Junior / Trainee Frontend Developer** opportunities.
+
+---
+
+## ✦ Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://mentalhub-nine.vercel.app/">MentalHub</a></h3>
+      <p>A multilingual mental wellness application designed to help people check in with themselves, track mood patterns, and practice guided breathing.</p>
+      <p>
+        <a href="https://github.com/oleksaYevtush/MentalHub"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub source"/></a>
+        <a href="https://mentalhub-nine.vercel.app/"><img src="https://img.shields.io/badge/Live-Demo-8E7BFF?style=flat&logo=vercel&logoColor=white" alt="Live demo"/></a>
+      </p>
+      <sub><b>Highlights</b></sub>
+      <ul>
+        <li>Stress assessment and personalized recommendations</li>
+        <li>Mood tracker with notes, tags, and data visualization</li>
+        <li>Guided breathing exercises with animation and sound</li>
+        <li>Multilingual UI, theme switching, and local persistence</li>
+      </ul>
+      <sub><b>React 18 · JavaScript · Vite · Zustand · Tailwind CSS · Framer Motion · Recharts</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧳 <a href="https://tiny-tidy-ten.vercel.app/">Tiny Tidy: Cozy Cats</a></h3>
+      <p>A cozy 16-bit packing puzzle built for <b>Reddit Devvit Web</b>. Arrange pixel-art travel essentials in a suitcase, rotate pieces, and solve the daily challenge.</p>
+      <p>
+        <a href="https://github.com/oleksaYevtush/Tiny-Tidy"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub source"/></a>
+        <a href="https://tiny-tidy-ten.vercel.app/"><img src="https://img.shields.io/badge/Play-Game-8E7BFF?style=flat&logo=vercel&logoColor=white" alt="Play game"/></a>
+      </p>
+      <sub><b>Highlights</b></sub>
+      <ul>
+        <li>Drag-and-drop, touch controls, and 90° rotation</li>
+        <li>Collision checks, snapping, undo, and hints</li>
+        <li>Daily puzzle selection and scoring system</li>
+        <li>Typed game logic with unit tests</li>
+      </ul>
+      <sub><b>React 19 · TypeScript · Vite · Tailwind CSS · Node.js · Hono · Redis</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ✦ Toolbox
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,firebase,nodejs,git,github,figma,vscode&theme=dark&perline=7" alt="Technologies and tools" />
+</div>
 
 <p align="center">
- <img width="400" src="./assets/githubwo.gif" alt="github"/>
+  <img src="https://img.shields.io/badge/State%20Management-Zustand%20%7C%20Redux-764ABC?style=flat-square" alt="State management"/>
+  <img src="https://img.shields.io/badge/Animation-Framer%20Motion-EF5DA8?style=flat-square" alt="Framer Motion"/>
+  <img src="https://img.shields.io/badge/Data%20Visualization-Recharts-22A699?style=flat-square" alt="Recharts"/>
+  <img src="https://img.shields.io/badge/Workflow-REST%20APIs%20%7C%20Responsive%20UI-526D82?style=flat-square" alt="Workflow"/>
 </p>
+
+---
+
+## ✦ GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/oleksaYevtush">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=oleksaYevtush&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A9B7FF&icon_color=68D7D3&text_color=C9D1D9" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/oleksaYevtush">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oleksaYevtush&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A9B7FF&text_color=C9D1D9" alt="Top languages"/>
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=oleksaYevtush&theme=tokyonight&hide_border=true&background=0D1117&ring=8E7BFF&fire=68D7D3&currStreakLabel=A9B7FF" alt="GitHub streak"/>
+
+</div>
+
+## ✦ Coding activity
+
 <div align="center">
    <a href="https://github.com/oleksaYevtush/oleksaYevtush"> <img src="https://wakatime.com/badge/user/d071d91a-8cbf-4f72-8c78-001cb6b0c597.svg" alt="Wakatime" /></a>
 </div>
 
-- :telescope:  I’m currently learning TS
-
-- :seedling: I'm currently working on a volunteer project!
-
-- :zap: I am currently improving my skills and taking additional courses.
-- :mailbox: Contacts:
-- [![Telegram Badge](https://img.shields.io/badge/%40olexaevtush-0088CC?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/OlexaEvtush)
-- [![Gmail Badge](https://img.shields.io/badge/olexaevtush%40gmail.com-red?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:olexaevtush@gmail.com)
-- [![Linkedin Badge](https://img.shields.io/badge/Linkedin-36454F?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/оleksa-yevtush/)
-
-### 💻  Technologies:
-
-<div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="html5" alt="html5" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="css" alt="css" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="javascript" alt="javascript" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="reactjs" alt="reactjs" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-plain.svg" title="typescript" alt="typescript" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-line.svg" title="nextjs" alt="nextjs" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="nodejs" alt="nodejs" width="50" height="50"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-plain.svg" title="tailwindcss" alt="tailwindcss" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="sass/scss" alt="sass/scss" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/npm/npm-original-wordmark.svg" title="npm" alt="npm" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/gulp/gulp-plain.svg" title="gulp" alt="gulp" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/webpack/webpack-original.svg" title="webpack" alt="webpack" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jquery/jquery-plain.svg" title="jquery" alt="jquery" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="redux" alt="redux" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg" title="spring" alt="spring" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/yarn/yarn-original.svg" title="yarn" alt="yarn" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/babel/babel-original.svg" title="babel" alt="babel" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-original.svg" title="eslint" alt="eslint" width="50" height="50"/>&nbsp;
-</div>
-
-### 🛠 Tools:
-
-<div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/photoshop/photoshop-plain.svg" title="photoshop" alt="photoshop" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" title="canva" alt="canva" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" title="figma" alt="figma" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/trello/trello-plain.svg" title="trello" alt="trello" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original-wordmark.svg" title="jira" alt="jira" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/slack/slack-original.svg" title="slack" alt="slack" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/gitlab/gitlab-original-wordmark.svg" title="gitlab" alt="gitlab" width="40" height="40"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/YouTube_Logo_%282013-2017%29.svg" title="YouTube" alt="YouTube" width="40" height="40"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Notion-logo.svg" title="Notion" alt="Notion" width="40" height="40"/>&nbsp;
-</div>
-
-### GitHub Stats :
-
-<table align="center">
-  <tr>
-  <td>
-  <a href="https://github.com/oleksaYevtush/oleksaYevtush"> <img src="https://github-readme-stats-arasgungore.vercel.app/api?username=oleksaYevtush&theme=cobalt&hide_border=true&show_icons=true&count_private=true" alt="Oleksandra Yevtushenko GitHub Stats" /></a>
-  </td>
-  <td>
-  <a href="https://github.com/anuraghazra/github-readme-stats"> <img src="https://github-readme-stats-arasgungore.vercel.app/api/top-langs/?username=oleksaYevtush&theme=outrun&hide_border=true&langs_count=8&layout=compact&count_private=true" alt="Top Languages" /></a>
-  </td>
-  </tr>
-  <tr>
-  <td colspan=2 align="center">
- <a href="https://git.io/streak-stats"> <img src="http://github-readme-streak-stats.herokuapp.com?user=oleksaYevtush&hide_border=true&theme=tokyonight&date_format=j%20M%5B%20Y%5D" alt="Oleksandra Yevtushenko GitHub Readme Streak Stats" /> </a>
-  </td>
-  </tr>
-</table>
-
 [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=oleksaYevtush&theme=outrun)](https://github.com/anuraghazra/github-readme-stats)
 
+---
 
+<div align="center">
+
+### Thanks for stopping by ✨
+
+*Curiosity in, bugs out. Repeat.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:8E7BFF,100:68D7D3&height=110&section=footer&animation=twinkling" width="100%" alt="Animated footer wave"/>
+
+</div>
