@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="t d" shape-rendering="crispEdges">
+<title id="t">Health Mantra</title><desc id="d">A pixel-art sunrise over quiet mountains with a yoga mat, plants and a calm morning atmosphere.</desc>
+<rect width="640" height="260" rx="14" fill="#e7eadb"/><rect y="178" width="640" height="82" fill="#b4c19e"/>
+<rect x="0" y="0" width="640" height="178" fill="#d9e4d9"/>
+<circle cx="475" cy="78" r="39" fill="#f3d08a"/>
+<path d="M0 160L84 82L137 134L212 61L311 162V190H0Z" fill="#8ea48b"/>
+<path d="M190 177L306 83L382 151L466 95L640 184V206H190Z" fill="#779277"/>
+<path d="M0 185L115 137L201 184L300 139L402 190L521 142L640 182V220H0Z" fill="#6d896f"/>
+<!-- distant clouds -->
+<path d="M92 56H140V64H92ZM124 48H156V56H124ZM330 44H364V52H330Z" fill="#f5eee0"/>
+<!-- yoga mat -->
+<rect x="195" y="199" width="266" height="30" rx="5" fill="#b87965"/>
+<rect x="207" y="204" width="244" height="20" fill="#d7a18a"/>
+<path d="M205 198H457" stroke="#8d5d50" stroke-width="4"/>
+<ellipse cx="327" cy="198" rx="42" ry="10" fill="#657f68"/>
+<!-- meditating figure -->
+<circle cx="329" cy="132" r="19" fill="#d9a77f"/>
+<path d="M309 130V117L321 101H340L351 117V133H342V120H319V134Z" fill="#704f43"/>
+<path d="M300 151Q328 134 358 151L376 190H282Z" fill="#8c9d7f"/>
+<path d="M296 176L261 195L274 204L320 188M359 176L396 195L383 204L335 188" fill="none" stroke="#d9a77f" stroke-width="11"/>
+<path d="M317 139H322M338 139H343" stroke="#59463d" stroke-width="3"/>
+<!-- foreground plants -->
+<rect x="72" y="184" width="36" height="29" fill="#bd8861"/><path d="M90 184V134M90 163Q64 157 65 134Q88 140 90 163M90 168Q117 155 114 132Q93 140 90 168" fill="#698a68" stroke="#496a4d" stroke-width="3"/>
+<rect x="521" y="185" width="38" height="28" fill="#c38a62"/><path d="M540 185V125M540 158Q513 151 514 127Q538 134 540 158M540 167Q568 151 566 126Q544 137 540 167" fill="#698a68" stroke="#496a4d" stroke-width="3"/>
+<!-- sun specks -->
+<g fill="#fff0be"><rect x="155" y="47" width="8" height="8"/><rect x="552" y="51" width="7" height="7"/><rect x="407" y="39" width="7" height="7"/></g>
+</svg>
