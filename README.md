@@ -2,164 +2,114 @@
 
 <img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/pixel-dev-room.svg" width="100%" alt="Animated pixel-art developer room: moonlit window, glowing monitor, plant, coffee and a sleepy cat" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=850&color=8DE7D0&center=true&vCenter=true&width=700&lines=front-end+developer.exe+is+running...;making+the+web+a+little+more+human;currently+crafting+with+React+%26+TypeScript;debugging+with+coffee+%E2%98%95" alt="Animated typing intro" />
+<p>
+  <a href="https://portfolio-oleksa-yevtush.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-282344?style=for-the-badge&labelColor=17152E&color=8C7CFF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LINKEDIN-282344?style=for-the-badge&labelColor=17152E&color=67CDB8" alt="LinkedIn" /></a>
+  <a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL-282344?style=for-the-badge&labelColor=17152E&color=DA91B8" alt="Email" /></a>
+</p>
 
-<br/>
-
-<a href="https://portfolio-oleksa-yevtush.vercel.app/"><img src="https://img.shields.io/badge/↗_PORTFOLIO-292447?style=for-the-badge&labelColor=17152E&color=8C7CFF" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LET'S_CONNECT-292447?style=for-the-badge&labelColor=17152E&color=67CDB8" alt="LinkedIn"/></a>
-<a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-292447?style=for-the-badge&labelColor=17152E&color=DA91B8" alt="Email"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-`┌──────────────────────────────────────────────────────────────┐`  
-`│  PLAYER: OLEKSANDRA             CLASS: FRONTEND DEVELOPER    │`  
-`│  CURRENT QUEST: build useful things · collect tiny details   │`  
-`└──────────────────────────────────────────────────────────────┘`
+<p><strong>Frontend developer · React · TypeScript · Next.js</strong></p>
+<p><a href="#about">About</a>　·　<a href="#selected-work">Selected work</a>　·　<a href="#toolbox">Toolbox</a>　·　<a href="#time-log">Time log</a></p>
 
 </div>
-
-## `01 / PLAYER PROFILE`
-
-Hey, I'm **Oleksandra** — a frontend developer who likes thoughtful interfaces, playful details, and making ideas actually work.
-
-My main playground is **React + JavaScript + TypeScript**. I enjoy the whole process: turning a rough idea into a usable interface, figuring out state and interaction logic, and polishing the little details people notice without knowing why.
-
-**Currently looking for:** remote Junior / Trainee Frontend Developer opportunities.
-
-<details>
-<summary>✦ A few more pixels about me</summary>
-<br/>
-
-- I came to frontend from a medical background, so details, responsibility, and calm problem-solving are familiar territory.
-- I learn best by building real things, breaking them, and figuring out why.
-- I have a soft spot for cozy interfaces, pixel art, and projects with a purpose.
-- My preferred debugging companion is coffee. The cat is management.
-
-</details>
 
 ---
 
-## `02 / QUEST BOARD`
+<h2 id="about">A little about me</h2>
 
-<div align="center">
+I'm **Oleksandra**, a frontend developer who moved into tech from medicine.
 
-### ✦ ACTIVE BUILDS ✦
+That background still shapes how I work: I pay attention to details, like understanding how things work, and care about the person on the other side of the screen. These days, most of my time goes into building with **React, JavaScript and TypeScript**.
 
-</div>
+I enjoy interfaces that have a bit of personality, but I care just as much about what happens after someone clicks the button. Lately I've been especially interested in interactive features, application logic and turning small ideas into things people can actually use.
+
+**Currently open to:** remote Junior / Trainee Frontend opportunities.
+
+---
+
+<h2 id="selected-work">Selected work <sub> / things I've built</sub></h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🧠 MENTALHUB
-
-`wellness app / shipped`
-
-<a href="https://mentalhub-nine.vercel.app/">
-<img src="https://img.shields.io/badge/OPEN_LIVE_APP-6D5CE8?style=for-the-badge&logo=vercel&logoColor=white" alt="Open MentalHub"/>
-</a>
-<a href="https://github.com/oleksaYevtush/MentalHub">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-25213F?style=for-the-badge&logo=github&logoColor=white" alt="MentalHub source"/>
-</a>
-
-</div>
-
-A multilingual mental wellness space for stress check-ins, mood tracking, and guided breathing.
-
-**Built features**
-- Stress assessment with tailored guidance
-- Mood journal, tags, notes & 7-day charts
-- Animated breathing exercises with optional sound
-- Multiple languages, themes, and local persistence
-
-**Stack**  
-`React` `JavaScript` `Vite` `Zustand` `Tailwind` `Framer Motion` `Recharts`
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🧳 TINY TIDY: COZY CATS
-
-`daily puzzle / Devvit Web`
-
-<a href="https://tiny-tidy-ten.vercel.app/">
-<img src="https://img.shields.io/badge/PLAY_THE_GAME-6D5CE8?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Tiny Tidy"/>
-</a>
-<a href="https://github.com/oleksaYevtush/Tiny-Tidy">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-25213F?style=for-the-badge&logo=github&logoColor=white" alt="Tiny Tidy source"/>
-</a>
-
-</div>
-
-A cozy 16-bit packing puzzle made for Reddit Interactive Posts. Fit every item into the suitcase, rotate pieces, and solve the daily challenge.
-
-**Built features**
-- Drag-and-drop and touch-friendly controls
-- Rotation, snapping, collision checks & recovery
-- Undo, hints, scoring, and daily puzzle rotation
-- Typed game engine with unit tests
-
-**Stack**  
-`React 19` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Hono` `Redis`
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧳 Tiny Tidy: Cozy Cats</h3>
+      <p><sub>HACKATHON SUBMISSION · INTERACTIVE GAME</sub></p>
+      <p>A 16-bit packing puzzle made for Reddit Interactive Posts. Players arrange travel items inside a suitcase, rotate pieces and solve the shared daily challenge.</p>
+      <p><strong>A few things under the hood</strong></p>
+      <ul>
+        <li>Drag-and-drop with mouse and touch controls</li>
+        <li>Rotation, snapping, collision checks and invalid-drop recovery</li>
+        <li>Undo, hints, scoring and deterministic daily levels</li>
+        <li>Shared game logic, unit tests and automated CI checks</li>
+      </ul>
+      <p><strong>Stack</strong><br/>React 19 · TypeScript · Vite · Tailwind CSS · Node.js · Hono · Reddit Devvit</p>
+      <p><a href="https://tiny-tidy-ten.vercel.app/">▶ Play the game</a>　·　<a href="https://github.com/oleksaYevtush/Tiny-Tidy">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 MentalHub</h3>
+      <p><sub>WEB APP · PERSONAL PROJECT</sub></p>
+      <p>A multilingual self-reflection space with stress check-ins, a mood journal and guided breathing exercises. Mood entries stay in the user's browser.</p>
+      <p><strong>A few things under the hood</strong></p>
+      <ul>
+        <li>Stress questionnaire with results and tailored guidance</li>
+        <li>Mood entries with notes, tags and a 7-day chart</li>
+        <li>Animated breathing exercises and optional sound</li>
+        <li>Language switching, themes and local persistence</li>
+      </ul>
+      <p><strong>Stack</strong><br/>React · JavaScript · Vite · React Router · Zustand · Tailwind CSS · Framer Motion · Recharts</p>
+      <p><a href="https://mentalhub-nine.vercel.app/">▶ Open the app</a>　·　<a href="https://github.com/oleksaYevtush/MentalHub">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕯️ AromaHaven</h3>
+      <p><sub>ONLINE STORE · PERSONAL PROJECT</sub></p>
+      <p>An aromatherapy storefront with a product catalogue and Firebase-backed data. Built to explore the parts of an online shop beyond the landing page.</p>
+      <p><strong>Stack</strong><br/>React · Express · Firebase · Firestore · Tailwind CSS · Framer Motion</p>
+      <p><a href="https://aroma-haven.vercel.app/">▶ Visit the store</a>　·　<a href="https://github.com/oleksaYevtush/AromaHaven">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧘 Health Mantra</h3>
+      <p><sub>RESPONSIVE WEBSITE · PERSONAL PROJECT</sub></p>
+      <p>A yoga website focused on a calm browsing experience, responsive layouts, smooth scrolling and a validated contact form.</p>
+      <p><strong>Stack</strong><br/>React · TypeScript · Tailwind CSS · Framer Motion · Lenis · React Hook Form</p>
+      <p><a href="https://health-mantra.vercel.app/">▶ Visit the website</a>　·　<a href="https://github.com/oleksaYevtush/healthMantra">Source code</a></p>
+    </td>
+  </tr>
 </table>
 
-<div align="center">
-
-`✦ more experiments & older builds live in my` [portfolio](https://portfolio-oleksa-yevtush.vercel.app/) `✦`
-
-</div>
+<p align="center">
+  <sub>More experiments, smaller builds and older projects live in my <a href="https://portfolio-oleksa-yevtush.vercel.app/">portfolio</a>.</sub>
+</p>
 
 ---
 
-## `03 / INVENTORY`
+<h2 id="toolbox">My toolbox</h2>
 
-<div align="center">
+<table>
+  <tr>
+    <td width="22%"><strong>Frontend</strong></td>
+    <td>JavaScript · TypeScript · React · Next.js · HTML · CSS · SCSS</td>
+  </tr>
+  <tr>
+    <td><strong>UI & motion</strong></td>
+    <td>Tailwind CSS · MUI · Framer Motion · GSAP · Lenis</td>
+  </tr>
+  <tr>
+    <td><strong>Data & services</strong></td>
+    <td>REST APIs · Firebase · Firestore · Node.js · Express · Hono</td>
+  </tr>
+  <tr>
+    <td><strong>Workflow</strong></td>
+    <td>Git · GitHub · Vite · Vercel · Figma · DevTools</td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,nodejs,firebase,git,github,figma,vscode&theme=dark&perline=7" alt="Frontend development tools and technologies"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATE-Zustand_%7C_Redux-282344?style=flat-square&labelColor=17152E" alt="State management"/>
-<img src="https://img.shields.io/badge/UI-Framer_Motion_%7C_MUI-282344?style=flat-square&labelColor=17152E" alt="UI tools"/>
-<img src="https://img.shields.io/badge/DATA-REST_APIs_%7C_Recharts-282344?style=flat-square&labelColor=17152E" alt="Data tools"/>
-<img src="https://img.shields.io/badge/WORKFLOW-Git_%7C_GitHub_%7C_Vercel-282344?style=flat-square&labelColor=17152E" alt="Workflow"/>
-
-</div>
-
----
-
-## `04 / GITHUB ARCADE`
-
-<div align="center">
-
-<a href="https://github.com/oleksaYevtush">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=oleksaYevtush&show_icons=true&hide_border=true&theme=tokyonight&bg_color=17152E&title_color=B6A7FF&icon_color=8DE7D0&text_color=E4DFF5" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/oleksaYevtush">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oleksaYevtush&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&bg_color=17152E&title_color=B6A7FF&text_color=E4DFF5" alt="Most used languages"/>
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=oleksaYevtush&theme=tokyonight&hide_border=true&background=17152E&ring=9C8AFF&fire=8DE7D0&currStreakLabel=B6A7FF" alt="GitHub contribution streak"/>
-
-</div>
+I like getting the fundamentals right: responsive behavior, clear component boundaries, predictable state and useful feedback when something goes wrong. Animation is fun; making the interface work without it is still the job.
 
 ---
 
-## `05 / TIME LOG`
+<h2 id="time-log">A small time log</h2>
 
 <div align="center">
 
@@ -173,11 +123,8 @@ A cozy 16-bit packing puzzle made for Reddit Interactive Posts. Fit every item i
 
 <div align="center">
 
-`╭─────────────────────────────────────────────────────────────╮`  
-`│  QUEST STATUS: OPEN TO NEW OPPORTUNITIES                     │`  
-`│  NEXT LEVEL: ship, learn, repeat.                            │`  
-`╰─────────────────────────────────────────────────────────────╯`
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=3500&pause=1000&color=DA91B8&center=true&vCenter=true&width=500&lines=thanks+for+visiting+my+little+corner+of+GitHub+%E2%9C%A8;now+back+to+the+code..." alt="Animated sign-off"/>
+<p><strong>Thanks for stopping by.</strong></p>
+<p>There's probably coffee on my desk and a cat pretending to help.</p>
+<p><sub>Build something useful. Make it feel right. Repeat.</sub></p>
 
 </div>
