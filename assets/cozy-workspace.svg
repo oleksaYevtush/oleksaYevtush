@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">A quiet afternoon at a frontend developer's desk</title>
+  <desc id="desc">Warm pixel-art room with a developer at her desk, a sleeping orange cat, plants, books and a sunny window.</desc>
+  <defs>
+    <pattern id="wood" width="22" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6H22M7 0V6M17 6V12" fill="none" stroke="#9a6045" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d88d"/>
+      <stop offset="1" stop-color="#f3b978"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8c9bf"/>
+      <stop offset="1" stop-color="#e5d6a7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- room -->
+  <rect width="560" height="340" rx="16" fill="#f4e4cd"/>
+  <rect x="0" y="0" width="560" height="238" fill="#b96f55"/>
+  <path d="M0 236H560V340H0Z" fill="#c58a5c"/>
+  <path d="M0 236H560V340H0Z" fill="url(#wood)" opacity=".8"/>
+  <path d="M0 235H560" stroke="#744a3d" stroke-width="5"/>
+
+  <!-- window -->
+  <rect x="356" y="26" width="170" height="164" fill="#70483d"/>
+  <rect x="364" y="34" width="154" height="148" fill="url(#sky)"/>
+  <circle cx="481" cy="64" r="17" fill="#f7d88d"/>
+  <path d="M364 145L398 111L422 133L450 100L518 151V182H364Z" fill="#78926e"/>
+  <path d="M364 157L404 132L438 154L471 127L518 157V182H364Z" fill="#668668"/>
+  <path d="M395 142V116H421V142M450 150V119H477V150" fill="#e8c18a"/>
+  <path d="M395 127H421M450 130H477" stroke="#f8e7c9" stroke-width="4"/>
+  <path d="M440 34V182M364 109H518" stroke="#70483d" stroke-width="7"/>
+  <path d="M350 25H533V34H350Z" fill="#754a3c"/>
+  <path d="M352 190H532V198H352Z" fill="#754a3c"/>
+
+  <!-- shelf and books -->
+  <rect x="28" y="75" width="190" height="8" fill="#70483d"/>
+  <rect x="42" y="49" width="22" height="26" fill="#e8c18a"/>
+  <rect x="68" y="43" width="18" height="32" fill="#637b5c"/>
+  <rect x="90" y="51" width="28" height="24" fill="#d99570"/>
+  <rect x="124" y="40" width="21" height="35" fill="#e6d3af"/>
+  <rect x="149" y="48" width="16" height="27" fill="#6a7660"/>
+  <rect x="170" y="55" width="32" height="20" fill="#d5a56d"/>
+
+  <!-- hanging lights -->
+  <path d="M20 18Q92 54 165 18T310 18" fill="none" stroke="#70483d" stroke-width="2"/>
+  <g fill="#ffe5a6">
+    <rect x="46" y="27" width="7" height="7"/><rect x="99" y="31" width="7" height="7"/>
+    <rect x="151" y="27" width="7" height="7"/><rect x="205" y="24" width="7" height="7"/>
+    <rect x="260" y="22" width="7" height="7"/>
+  </g>
+
+  <!-- plant -->
+  <rect x="25" y="174" width="36" height="38" fill="#b87853"/>
+  <rect x="22" y="170" width="42" height="8" fill="#70483d"/>
+  <path d="M43 172V130M43 148Q16 143 18 120Q42 122 43 148M43 157Q68 150 68 127Q47 129 43 157" fill="#668668" stroke="#3f604c" stroke-width="3"/>
+  <path d="M43 139Q30 119 39 108Q55 120 43 139" fill="#7f9a6d" stroke="#3f604c" stroke-width="3"/>
+
+  <!-- desk -->
+  <rect x="112" y="224" width="416" height="20" fill="#87543e"/>
+  <rect x="130" y="244" width="16" height="74" fill="#70483d"/>
+  <rect x="486" y="244" width="16" height="74" fill="#70483d"/>
+  <rect x="112" y="218" width="416" height="10" fill="#d59a67"/>
+  <path d="M112 218H528V238H112Z" fill="url(#wood)"/>
+
+  <!-- monitor -->
+  <rect x="293" y="104" width="128" height="101" rx="5" fill="#4b4748" stroke="#70483d" stroke-width="5"/>
+  <rect x="301" y="112" width="112" height="83" fill="#263a40"/>
+  <g stroke-linecap="square" stroke-width="4">
+    <path d="M312 128H365" stroke="#df9b72"/>
+    <path d="M312 140H390" stroke="#9ab58a"/>
+    <path d="M322 152H378" stroke="#e7c987"/>
+    <path d="M322 164H397" stroke="#9ab58a"/>
+    <path d="M312 176H359" stroke="#df9b72"/>
+  </g>
+  <rect x="350" y="205" width="14" height="13" fill="#70483d"/>
+  <rect x="330" y="216" width="55" height="5" fill="#70483d"/>
+
+  <!-- laptop -->
+  <rect x="214" y="160" width="72" height="55" rx="4" fill="#554b4b" stroke="#70483d" stroke-width="4"/>
+  <rect x="221" y="167" width="58" height="39" fill="#263a40"/>
+  <path d="M206 216H294L283 222H218Z" fill="#8d6758"/>
+  <path d="M230 178H265M230 187H270M230 196H253" stroke="#9ab58a" stroke-width="3"/>
+
+  <!-- developer -->
+  <rect x="164" y="157" width="32" height="32" fill="#f0c5a0"/>
+  <path d="M160 158V139H171V132H190V143H198V163H190V151H171V164Z" fill="#d9a45e"/>
+  <rect x="171" y="169" width="5" height="5" fill="#55413c"/>
+  <rect x="187" y="169" width="5" height="5" fill="#55413c"/>
+  <path d="M178 180H188" stroke="#ad6659" stroke-width="3"/>
+  <path d="M147 194H211V220H147Z" fill="#eee4d5"/>
+  <path d="M147 194L164 184H194L211 194" fill="#f4eadc"/>
+  <path d="M156 203H202M156 211H202" stroke="#d6c2a8" stroke-width="3"/>
+  <path d="M166 220V235M195 220V235" stroke="#70483d" stroke-width="5"/>
+
+  <!-- cat on desk -->
+  <path d="M429 217Q424 202 436 194L434 181L450 190Q465 183 479 194L490 183L493 204Q505 217 493 229H443Q431 228 429 217Z" fill="#d98c52" stroke="#70483d" stroke-width="3"/>
+  <path d="M441 200L440 188L450 197M478 197L490 188L489 202" fill="#e8b17a"/>
+  <path d="M449 209H454M472 209H477" stroke="#5b443e" stroke-width="3"/>
+  <path d="M461 214L465 217L469 214" fill="none" stroke="#8d5148" stroke-width="2"/>
+  <path d="M431 222Q416 226 419 214" fill="none" stroke="#d98c52" stroke-width="7" stroke-linecap="square"/>
+  <path d="M440 228H490" stroke="#f1c18a" stroke-width="4"/>
+
+  <!-- mug -->
+  <rect x="384" y="199" width="25" height="22" rx="3" fill="#f0dfc3" stroke="#70483d" stroke-width="3"/>
+  <path d="M409 204H417V216H409" fill="none" stroke="#70483d" stroke-width="3"/>
+  <path d="M390 193Q385 184 391 179M400 193Q395 184 401 179" fill="none" stroke="#f6e1b5" stroke-width="2"/>
+
+  <!-- small plant near window -->
+  <rect x="514" y="183" width="23" height="28" fill="#c48b5e"/>
+  <path d="M526 184V154M526 168Q507 161 510 145Q527 151 526 168M526 173Q545 165 543 149Q528 153 526 173" fill="#6b8d67" stroke="#3f604c" stroke-width="2"/>
+
+  <!-- small floor rug -->
+  <path d="M180 320H407V332H180Z" fill="#e1b78a" opacity=".8"/>
+  <path d="M192 325H395" stroke="#b8795b" stroke-width="3" stroke-dasharray="8 7"/>
+</svg>
