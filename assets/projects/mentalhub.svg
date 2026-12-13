@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="t d" shape-rendering="crispEdges">
+<title id="t">MentalHub</title><desc id="d">A quiet pixel-art greenhouse window with a journal, growing plants, and a gentle evening sky.</desc>
+<rect width="640" height="260" rx="14" fill="#e6eee6"/><rect y="205" width="640" height="55" fill="#b4c5aa"/>
+<rect x="178" y="28" width="282" height="175" fill="#6a7868"/><rect x="190" y="40" width="258" height="151" fill="#c0d5d1"/>
+<rect x="190" y="40" width="258" height="79" fill="#b6d4d6"/><circle cx="383" cy="75" r="22" fill="#f3d99a"/>
+<path d="M190 144L235 100L269 131L321 88L448 145V191H190Z" fill="#839b80"/>
+<path d="M190 162L256 123L300 153L351 118L448 160V191H190Z" fill="#6f8d72"/>
+<path d="M319 40V191M190 119H448" stroke="#6a7868" stroke-width="8"/>
+<!-- plant pots -->
+<rect x="52" y="174" width="43" height="38" fill="#c78e67"/><path d="M74 174V112M74 145Q44 141 43 111Q72 117 74 145M74 153Q105 139 102 110Q77 119 74 153" fill="#6e9573" stroke="#496b52" stroke-width="4"/>
+<rect x="117" y="184" width="34" height="28" fill="#d9b47b"/><path d="M134 184V142M134 165Q115 158 117 139Q134 145 134 165M134 172Q156 161 154 142Q137 148 134 172" fill="#83a17c" stroke="#526f55" stroke-width="3"/>
+<rect x="506" y="176" width="52" height="36" fill="#c58f6d"/><path d="M532 176V111M532 143Q499 138 499 107Q528 115 532 143M532 155Q563 142 562 111Q538 118 532 155" fill="#6e9573" stroke="#496b52" stroke-width="4"/>
+<!-- open journal -->
+<path d="M235 176H335V225H235Z" fill="#f5e8d5" stroke="#8d7965" stroke-width="4"/>
+<path d="M285 177V224" stroke="#b69d7d" stroke-width="3"/>
+<path d="M246 190H275M246 200H275M297 190H325M297 200H325" stroke="#93a88e" stroke-width="3"/>
+<!-- mug -->
+<rect x="375" y="181" width="30" height="27" fill="#f4e5ce" stroke="#7b6d5e" stroke-width="3"/><path d="M405 187H415V201H405" fill="none" stroke="#7b6d5e" stroke-width="4"/>
+<path d="M382 174Q375 165 383 158M394 174Q388 166 395 159" stroke="#c8a783" stroke-width="3" fill="none"/>
+<!-- fireflies -->
+<g fill="#f0cf8e"><rect x="89" y="58" width="8" height="8"/><rect x="142" y="93" width="6" height="6"/><rect x="493" y="67" width="7" height="7"/><rect x="568" y="116" width="6" height="6"/></g>
+</svg>
