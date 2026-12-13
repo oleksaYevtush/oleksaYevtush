@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="t d" shape-rendering="crispEdges">
+<title id="t">Tiny Tidy Cozy Cats</title><desc id="d">A pixel-art orange cat peeks from an open travel suitcase with colorful packing pieces.</desc>
+<rect width="640" height="260" rx="14" fill="#e8eddd"/><path d="M0 206H640V260H0Z" fill="#bdc9a5"/><path d="M0 212H640" stroke="#8d9a79" stroke-width="5"/>
+<g fill="#f5e4bd"><rect x="36" y="39" width="8" height="8"/><rect x="86" y="73" width="7" height="7"/><rect x="555" y="34" width="8" height="8"/><rect x="592" y="91" width="6" height="6"/></g>
+<rect x="204" y="78" width="244" height="145" rx="10" fill="#98674e" stroke="#644638" stroke-width="8"/>
+<rect x="222" y="94" width="207" height="109" fill="#d7a878"/>
+<rect x="242" y="62" width="168" height="16" fill="#98674e"/><rect x="255" y="45" width="142" height="19" fill="none" stroke="#644638" stroke-width="8"/>
+<rect x="223" y="206" width="24" height="15" fill="#644638"/><rect x="407" y="206" width="24" height="15" fill="#644638"/>
+<!-- folded clothes -->
+<path d="M244 166L273 125L307 140L292 189H251Z" fill="#7d9b7b" stroke="#536f5a" stroke-width="5"/>
+<path d="M331 179L342 126L380 121L407 170L388 192H338Z" fill="#d98670" stroke="#96584e" stroke-width="5"/>
+<rect x="304" y="161" width="36" height="35" fill="#e8cf9f" stroke="#a88b63" stroke-width="4"/>
+<!-- cat -->
+<path d="M277 138V104L298 82L321 104L343 82L365 106V144Q352 163 321 163Q288 163 277 138Z" fill="#d88b4c" stroke="#754a39" stroke-width="5"/>
+<path d="M286 109L286 90L304 104M340 104L358 89L357 111" fill="#efb77b"/>
+<rect x="299" y="119" width="8" height="8" fill="#4d3b32"/><rect x="335" y="119" width="8" height="8" fill="#4d3b32"/>
+<path d="M314 135L321 140L328 135" fill="none" stroke="#8f5145" stroke-width="4"/>
+<path d="M307 147H336" stroke="#f0bf83" stroke-width="4"/>
+<!-- floating puzzle shapes -->
+<rect x="96" y="111" width="42" height="42" fill="#d88b4c"/><rect x="109" y="98" width="16" height="16" fill="#d88b4c"/>
+<rect x="500" y="113" width="45" height="28" fill="#7d9b7b"/><rect x="516" y="99" width="14" height="14" fill="#7d9b7b"/>
+<rect x="463" y="52" width="24" height="24" fill="#d9b56e"/><rect x="475" y="40" width="12" height="12" fill="#d9b56e"/>
+<g fill="#70483a"><rect x="116" y="181" width="8" height="8"/><rect x="530" y="169" width="8" height="8"/></g>
+</svg>
