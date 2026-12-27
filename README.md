@@ -1,49 +1,25 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/pixel-dev-room.svg" width="100%" alt="Animated pixel-art developer room: moonlit window, glowing monitor, plant, coffee and a sleepy cat" />
+<a href="https://portfolio-oleksa-yevtush.vercel.app/">
+  <img src="./assets/oleksandra-night-studio.gif" width="100%" alt="Open Oleksandra's portfolio. A moonlit pixel-art studio with a laptop, a second monitor and a ginger-and-white cat by candlelight." />
+</a>
 
-<br/>
+<h1>Oleksandra Yevtush</h1>
+<p><strong>Frontend developer</strong> &nbsp; / &nbsp; React &middot; TypeScript &middot; Next.js</p>
 
-<a href="https://portfolio-oleksa-yevtush.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-76513F?style=for-the-badge&labelColor=45352D&color=C98F68" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LINKEDIN-76513F?style=for-the-badge&labelColor=45352D&color=849777" alt="LinkedIn" /></a>
-<a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL-76513F?style=for-the-badge&labelColor=45352D&color=D5AD73" alt="Email" /></a>
-
-<p><strong>Frontend developer · React · TypeScript · Next.js</strong></p>
+<a href="https://portfolio-oleksa-yevtush.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-202342?style=for-the-badge&labelColor=171933&color=24547A" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LINKEDIN-202342?style=for-the-badge&labelColor=171933&color=50437D" alt="LinkedIn" /></a>
+<a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL-202342?style=for-the-badge&labelColor=171933&color=8C445F" alt="Email" /></a>
 
 </div>
 
----
+### <code>$ whoami</code>
 
-<table>
-<tr>
-<td width="54%" valign="middle">
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/cozy-workspace.svg" width="100%" alt="Warm pixel-art illustration of a sunlit developer atelier with plants, monitors and a sleepy orange cat" />
-</td>
-<td width="46%" valign="middle">
+I came to frontend development from medicine. I like working on the little decisions that shape how an interface feels, from rotating a puzzle piece in **Tiny Tidy** to choosing how a memory blooms in **MentalHub**.
 
-## A little corner of the internet
+I'm looking for a **remote Junior or Trainee Frontend role**.
 
-Hey, I'm **Oleksandra**.
-
-I build web interfaces with **React, JavaScript and TypeScript** — from responsive websites to small interactive products.
-
-I came to tech from medicine, so attention to detail, responsibility and thoughtful problem-solving were part of my toolkit long before my first component.
-
-I like interfaces with character, useful interactions and code that's easier to understand tomorrow than it was today.
-
-**Currently:** looking for remote Junior / Trainee Frontend opportunities.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<sub>☀️ A bit of code, a bit of curiosity, and a cat who thinks every keyboard is a bed.</sub>
-</div>
-
----
-
-## The things I've been making
+## Selected projects
 
 <p><sub>A few personal projects from my little corner of the web.</sub></p>
 
@@ -69,7 +45,7 @@ A cozy 16-bit packing puzzle built for Reddit Interactive Posts. Pack a suitcase
 
 <sub>WEB APP · PERSONAL PROJECT</sub>
 
-A multilingual self-reflection space with stress check-ins, a mood journal and guided breathing exercises. Mood entries stay in the browser.
+A multilingual mood journal with a pixel-art garden. Plant a memory, track daily emotions on the calendar or sync your journal across devices.
 
 **React · JavaScript · Vite · Zustand · Tailwind CSS · Framer Motion · Recharts**
 
@@ -142,7 +118,7 @@ I care about the fundamentals: responsive behavior, clear component boundaries, 
 
 ---
 
-## A little GitHub garden 🌱
+## GitHub garden 🌱
 
 <div align="center">
 
@@ -157,7 +133,7 @@ I care about the fundamentals: responsive behavior, clear component boundaries, 
 
 ---
 
-## A little time log
+## Coding time
 
 <div align="center">
 
