@@ -26,7 +26,7 @@ I'm looking for a **remote Junior or Trainee Frontend role**.
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/tiny-tidy.svg" width="100%" alt="Pixel-art suitcase puzzle with a curious orange cat peeking out" />
+<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/tiny-tidy.png" width="100%" alt="Pixel-art suitcase puzzle with a curious orange cat peeking out" />
 
 ### Tiny Tidy: Cozy Cats
 
@@ -39,7 +39,7 @@ A cozy 16-bit packing puzzle built for Reddit Interactive Posts. Pack a suitcase
 [Play the game ↗](https://tiny-tidy-ten.vercel.app/) · [Source code](https://github.com/oleksaYevtush/Tiny-Tidy)
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/mentalhub.svg" width="100%" alt="Pixel-art quiet garden and journal representing MentalHub" />
+<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/mentalhub.png" width="100%" alt="Pixel-art quiet garden and journal representing MentalHub" />
 
 ### MentalHub
 
@@ -54,7 +54,7 @@ A multilingual mood journal with a pixel-art garden. Plant a memory, track daily
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/aromahaven.svg" width="100%" alt="Pixel-art shelf with amber aromatherapy bottles, candle and botanical leaves" />
+<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/aromahaven.png" width="100%" alt="Pixel-art shelf with amber aromatherapy bottles, candle and botanical leaves" />
 
 ### AromaHaven
 
@@ -67,7 +67,7 @@ An aromatherapy storefront with a product catalogue and Firebase-backed data. Bu
 [Visit the store ↗](https://aroma-haven.vercel.app/) · [Source code](https://github.com/oleksaYevtush/AromaHaven)
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/health-mantra.svg" width="100%" alt="Pixel-art sunrise, mountains and a peaceful yoga mat" />
+<img src="https://raw.githubusercontent.com/oleksaYevtush/oleksaYevtush/main/assets/projects/health-mantra.png" width="100%" alt="Pixel-art sunrise, mountains and a peaceful yoga mat" />
 
 ### Health Mantra
 
