@@ -7,7 +7,7 @@
 <h1>Oleksandra Yevtush</h1>
 <p><strong>Frontend developer</strong> &nbsp; / &nbsp; React &middot; TypeScript &middot; Next.js</p>
 
-<a href="https://portfolio-oleksa-yevtush.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-202342?style=for-the-badge&labelColor=171933&color=24547A" alt="Portfolio" /></a>
+<a href="https://my-portfo-tau.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-202342?style=for-the-badge&labelColor=171933&color=24547A" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LINKEDIN-202342?style=for-the-badge&labelColor=171933&color=50437D" alt="LinkedIn" /></a>
 <a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL-202342?style=for-the-badge&labelColor=171933&color=8C445F" alt="Email" /></a>
 
