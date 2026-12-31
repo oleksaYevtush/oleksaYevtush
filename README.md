@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://portfolio-oleksa-yevtush.vercel.app/">
+<a href="https://my-portfo-tau.vercel.app">
   <img src="./assets/oleksandra-night-studio.gif" width="100%" alt="Open Oleksandra's portfolio. A moonlit pixel-art studio with a laptop, a second monitor and a ginger-and-white cat by candlelight." />
 </a>
 
 <h1>Oleksandra Yevtush</h1>
 <p><strong>Frontend developer</strong> &nbsp; / &nbsp; React &middot; TypeScript &middot; Next.js</p>
 
-<a href="https://my-portfo-tau.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-202342?style=for-the-badge&labelColor=171933&color=24547A" alt="Portfolio" /></a>
+<a href="https://my-portfo-tau.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-202342?style=for-the-badge&labelColor=171933&color=24547A" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/oleksa-yevtush/"><img src="https://img.shields.io/badge/LINKEDIN-202342?style=for-the-badge&labelColor=171933&color=50437D" alt="LinkedIn" /></a>
 <a href="mailto:olexaevtush@gmail.com"><img src="https://img.shields.io/badge/EMAIL-202342?style=for-the-badge&labelColor=171933&color=8C445F" alt="Email" /></a>
 
@@ -84,7 +84,7 @@ A yoga website focused on a calm browsing experience, responsive layouts, smooth
 
 <div align="center">
 <strong>More experiments, smaller builds and older projects:</strong><br/>
-<a href="https://portfolio-oleksa-yevtush.vercel.app/">my portfolio ↗</a>
+<a href="https://my-portfo-tau.vercel.app">my portfolio ↗</a>
 </div>
 
 ---
@@ -155,7 +155,7 @@ There's probably coffee on my desk and a cat pretending to help.
 
 **Build something useful. Make it feel right. Repeat.**
 
-<a href="https://portfolio-oleksa-yevtush.vercel.app/">Portfolio</a> ·
+<a href="https://my-portfo-tau.vercel.app">Portfolio</a> ·
 <a href="https://www.linkedin.com/in/oleksa-yevtush/">LinkedIn</a> ·
 <a href="mailto:olexaevtush@gmail.com">Email</a>
 
